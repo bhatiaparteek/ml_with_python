@@ -36,7 +36,7 @@ Running locally works too: Python 3 with `numpy`, `pandas`, `matplotlib`, `sciki
 | 19 | Convolutional Neural Networks | [`Chapter_19_CNN`](https://github.com/bhatiaparteek/ml_with_python/tree/main/Chapter_19_CNN) |
 | 21 | Recurrent Neural Networks | [`Chapter_21_RNN`](https://github.com/bhatiaparteek/ml_with_python/tree/main/Chapter_21_RNN) |
 
-📊 **Chapter slide decks** are in [`Book_PPTs`](https://github.com/bhatiaparteek/ml_with_python/tree/main/Book_PPTs). Code companions for the remaining chapters are being added in the same format.
+📊 One sample chapter slide deck (Chapter 1: Chap_1_Introduction_to_ML.pdf) is in the Book_PPTs folder. Faculty adopting the book can request the full PPT set by writing from their university email account, with affiliation and course details, to parteek.bhatia@gmail.com. Code companions for the remaining chapters are being added in the same format.
 
 ## Supplementary material — built from faculty feedback
 
@@ -52,7 +52,7 @@ Faculty teaching from the book asked for more depth in a few areas. Those reques
 
 ## For faculty
 
-If you are teaching from the book, you are welcome to use these notebooks and slides in your classes and lab sessions. For examination copies and adoption queries, please use the [Cambridge University Press page](https://www.cambridge.org/highereducation/books/machine-learning-with-python/DEA3D763262EB770E3E47DAEAA6588B5). Feedback and requests for supplementary topics are genuinely welcome — they shape what gets built next.
+If you are teaching from the book, you are welcome to use these notebooks and slides in your classes and lab sessions. Faculty adopting the book can request the full PPT set by writing from their university email account, with affiliation and course details, to parteek.bhatia@gmail.com. For examination copies and adoption queries, please use the [Cambridge University Press page](https://www.cambridge.org/highereducation/books/machine-learning-with-python/DEA3D763262EB770E3E47DAEAA6588B5). Feedback and requests for supplementary topics are genuinely welcome — they shape what gets built next.
 
 ## Citation
 
